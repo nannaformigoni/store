@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "BeststoreApplication",
+            "request": "launch",
+            "mainClass": "com.boostmytool.beststore.BeststoreApplication",
+            "projectName": "beststore"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-BeststoreApplication<beststore>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.beststore.BeststoreApplication",
+            "projectName": "beststore",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
